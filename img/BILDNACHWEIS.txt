@@ -1,0 +1,18 @@
+Alle Fotos: Unsplash (https://unsplash.com/license), Suche mit Filter „Free“, Stand 26.12.2026. Vor Veröffentlichung jede Fotoseite einzeln prüfen (kein Unsplash+).
+PLATZHALTER – durch Standbilder aus den Posts/Reels ersetzen (gleicher Dateiname genügt), mit Zustimmung der Firma.
+Quelle jeweils https://images.unsplash.com/photo-<ID>
+hero.jpg, hero-m.jpg  1758448721149-aa0ce8e1b2c9  Aalo Lens              -> Fischgrät-Lobby La Jolla
+s-lvp.jpg             1666871525829-a71efce76005  Fred Kleber            -> 800 sq ft National City
+s-herringbone.jpg     1761053130711-2515ef532bb5  Alex Cooper            -> Lobby La Jolla
+s-bath.jpg            1662624914003-9bb2095ca7a0  Jessica Hearn          -> Bad mit grauem Boden
+s-removal.jpg         1517581177682-a085bb7ffb15  Milivoj Kuhar          -> Rückbau Del Mar
+s-flip.jpg            1569152811536-fb47aced8409  Steven Ungermann       -> Otay Ranch
+s-commercial.jpg      1772306814076-ff65f53ac438  Craftsman Concrete Floors -> Aufzugslobby / Pflegeeinrichtung
+p-otay-before.jpg     1634586648651-f1fb9ec10d90  Stefan Lehner          -> Otay Ranch vorher
+p-otay-after.jpg      1783125127010-04a506ad3c12  Salvo Media LLC        -> Otay Ranch nachher
+p-lajolla.jpg         1769736436809-eab3de70b175  Sayless studios        -> La Jolla
+p-national.jpg        1697462247834-7d55761daea3  Clay Banks             -> National City
+p-ramona.jpg          1773578978637-c9771e7a9913  Clay Banks             -> Ramona
+p-delmar.jpg          1741105820127-97dd1aaafe87  Brett Jordan           -> Del Mar
+ablauf.jpg            1624574470112-46944be68409  Ernys
+Schrift: Inter (SIL OFL), lokal in fonts/. Karte: selbst gezeichnet, vereinfacht.
